@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoTienda - Inicio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>TecnoTienda</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="carrito.html">Carrito <span id="contador-carrito">0</span></a></li>
+                <li><a href="busqueda.html">Búsqueda</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <img src="https://images.unsplash.com/photo-1607082350899-7e105aa886ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Banner promocional">
+            <div class="banner-texto">
+                <h2>¡Bienvenido a TecnoTienda!</h2>
+                <p>Descubre la mejor tecnología al mejor precio</p>
+            </div>
+        </section>
+
+        <section class="mensaje-dinamico">
+            <h2 id="saludo"></h2>
+        </section>
+
+        <section class="productos-destacados">
+            <h2>🔥 Productos Más Vendidos</h2>
+            <p class="destacados-descripcion">Los favoritos de nuestros clientes</p>
+            <div class="lista-destacados">
+                <div class="producto-destacado">
+                    <span class="emoji-destacado">📱</span>
+                    <div class="info-destacado">
+                        <h3>iPhone 14 Pro</h3>
+                        <p class="precio-destacado">$999.99</p>
+                    </div>
+                </div>
+                
+                <div class="producto-destacado">
+                    <span class="emoji-destacado">💻</span>
+                    <div class="info-destacado">
+                        <h3>MacBook Pro 16"</h3>
+                        <p class="precio-destacado">$2,499.99</p>
+                    </div>
+                </div>
+                
+                <div class="producto-destacado">
+                    <span class="emoji-destacado">🎧</span>
+                    <div class="info-destacado">
+                        <h3>Sony WH-1000XM5</h3>
+                        <p class="precio-destacado">$349.99</p>
+                    </div>
+                </div>
+                
+                <div class="producto-destacado">
+                    <span class="emoji-destacado">⌚</span>
+                    <div class="info-destacado">
+                        <h3>Apple Watch Series 8</h3>
+                        <p class="precio-destacado">$429.99</p>
+                    </div>
+                </div>
+                
+                <div class="producto-destacado">
+                    <span class="emoji-destacado">🎮</span>
+                    <div class="info-destacado">
+                        <h3>PlayStation 5</h3>
+                        <p class="precio-destacado">$499.99</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cta-catalogo">
+                <a href="catalogo.html" class="boton-ver-catalogo">Ver Catálogo Completo</a>
+            </div>
+        </section>
+
+        <section class="caracteristicas">
+            <h2>¿Por qué elegir TecnoTienda?</h2>
+            <div class="grid-caracteristicas">
+                <div class="caracteristica">
+                    <span class="icono">🚚</span>
+                    <h3>Envío Gratis</h3>
+                    <p>En compras mayores a $500</p>
+                </div>
+                <div class="caracteristica">
+                    <span class="icono">🔒</span>
+                    <h3>Pago Seguro</h3>
+                    <p>Transacciones 100% protegidas</p>
+                </div>
+                <div class="caracteristica">
+                    <span class="icono">📞</span>
+                    <h3>Soporte 24/7</h3>
+                    <p>Asistencia técnica siempre disponible</p>
+                </div>
+                <div class="caracteristica">
+                    <span class="icono"↩️</span>
+                    <h3>30 Días de Garantía</h3>
+                    <p>Devoluciones sin complicaciones</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 TecnoTienda. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

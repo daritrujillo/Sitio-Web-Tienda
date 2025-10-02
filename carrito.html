@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoTienda - Carrito</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>MiTienda</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="carrito.html">Carrito <span id="contador-carrito">0</span></a></li>
+                <li><a href="busqueda.html">Búsqueda</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Tu Carrito de Compras</h2>
+        
+        <table class="tabla-carrito">
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Nombre</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=100&q=80" alt="Smartphone"></td>
+                    <td>Smartphone XYZ</td>
+                    <td class="precio-producto">$299.99</td>
+                    <td><input type="number" class="cantidad-input" value="1" min="1"></td>
+                    <td class="subtotal">$299.99</td>
+                </tr>
+                <tr>
+                    <td><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=100&q=80" alt="Auriculares"></td>
+                    <td>Auriculares Bluetooth</td>
+                    <td class="precio-producto">$59.99</td>
+                    <td><input type="number" class="cantidad-input" value="2" min="1"></td>
+                    <td class="subtotal">$119.98</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="total-compra">
+            Total: $<span id="total-compra">0.00</span>
+        </div>
+
+        <button class="boton" style="margin-top: 20px;">Proceder al Pago</button>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 TecnoTienda. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
